@@ -8,7 +8,7 @@ work = "2.12.0"
 playServicesAuth = "22.0.0"
 mlkitFace = "16.1.7"
 mlkitLabeling = "17.0.9"
-mlkitGenaiImageDescription = "1.0.0-beta1"
+mlkitGenaiImageDescription = "1.0.0-beta2"
 mlkitTranslate = "17.0.3"
 
 [libraries]
